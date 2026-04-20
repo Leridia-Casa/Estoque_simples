@@ -1,0 +1,42 @@
+# Estoque interativo
+
+**Descrição:**
+Este projeto é um software interativo desenvolvido em Python, com interface gráfica, utilizando elementos do customtkinter, uma biblioteca baseada no Tkinter, que é nativo do Python. O software também utiliza JSON, para o armazenamento dos dados.
+O principal objetivo do projeto é auxiliar no controle de um estoque, permitindo adicionar, remover, atualizar e visualizar produtos presentes no estoque e vizualizar um relatório com as ações e horario que foram feitas.
+
+**Tecnologias usadas:**
+Python
+Tkinter
+customtkinter
+JSON (para persistência dos dados)
+
+**Como rodar o projeto:**
+1.Instale a dependência principal (customtkinter):
+pip install customtkinter
+Ou, se você preferir usar o arquivo requirements.txt:
+pip install -r requirements.txt
+
+2. Rode o arquivo principal no terminal com o comando: 
+python main.py
+
+**Funcionalidades principais:**
+- Adicionar novos produtos ao estoque
+- Atualizar a quantidade de produtos (aumentar, diminuir ou alterar valor específico)
+- Remover produtos do estoque
+- Visualizar a lista completa de produtos e suas quantidades
+- Vizualizar o relatório de ações feitas no estoque
+- Alternar o tema da interface (claro/escuro)
+- Persistência dos dados do estoque em arquivo JSON, mantendo os dados entre sessões
+- Persistência do relatório em arquivo JSON, mantendo os dados entre sessões
+
+**Como usar:**
+- Ao abrir o programa, você verá a tela inicial com um botão para entrar no sistema de estoque.
+- No menu principal do estoque, escolha a ação desejada: adicionar produto, atualizar quantidade, remover produto, visualizar estoque, vizualizar relatório ou sair para a tela inicial.
+- Se desejar alterar o tema da janela, use o switch no topo da janela para mudá-lo.
+- Ao fechar o programa, o estoque será salvo automaticamente no arquivo JSON. Não é necessário a criação do arquivo JSON, nem fazer nenuma ação para deixar os dados salvos. O software já faz isso sozinho.
+
+**Estrutura do projeto:**
+main.py: arquivo principal que contém a interface gráfica, o controle das telas e as funções de manipulação do estoque (adicionar, remover, atualizar, etc).
+estoque.json: arquivo gerado para armazenar os dados do estoque (criado automaticamente após o primeiro uso).
+relatorio.json: arquivo gerado para armazenar os dados do relatório (criado automaticamente após o primeiro uso).
+requirements.txt: arquivo que contém bibliotecas externas utilizadas que precisam ser instaladas. (No caso, apenas o customtkinter)
